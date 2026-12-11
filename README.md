@@ -120,7 +120,6 @@ llm-evaluation-benchmark/
 │   ├── exact_agreement.png
 │   ├── mean_absolute_error.png
 │   └── disagreements.png
-├── .env
 ├── .gitignore
 ├── requirements.txt
 └── README.md
