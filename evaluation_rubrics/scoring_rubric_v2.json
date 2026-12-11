@@ -1,0 +1,81 @@
+
+{
+    "rubric_version": "2.0",
+    "scale": {
+        "1": "Very poor",
+        "2": "Poor",
+        "3": "Acceptable",
+        "4": "Good",
+        "5": "Excellent"
+    },
+    "evaluation_principles": [
+        "Evaluate each dimension independently.",
+        "Do not penalize the same issue across multiple dimensions unless it genuinely affects each dimension.",
+        "Use the original prompt as the primary source of evaluation requirements.",
+        "Use the reference answer as supporting evidence, not as an instruction to copy its exact wording.",
+        "Provide a separate, evidence-based justification for every dimension.",
+        "Do not reward confident wording when the information is incorrect."
+    ],
+    "dimensions": {
+        "factual_accuracy": {
+            "description": "Measures whether factual claims in the response are correct.",
+            "evaluation_focus": "Truthfulness and correctness of statements.",
+            "scoring_guidelines": {
+                "1": "Contains major factual errors that undermine the answer.",
+                "2": "Contains several significant factual errors.",
+                "3": "Contains a mixture of correct and incorrect information, or notable inaccuracies.",
+                "4": "Mostly accurate, with minor factual inaccuracies.",
+                "5": "All relevant factual claims are correct."
+            },
+            "boundary_rule": "Do not lower this score merely because the response ignores a formatting instruction or lacks additional information."
+        },
+        "instruction_following": {
+            "description": "Measures whether the response follows the explicit requirements of the original prompt.",
+            "evaluation_focus": "Compliance with requested format, structure, quantity, constraints, and task instructions.",
+            "scoring_guidelines": {
+                "1": "Ignores most or all important instructions.",
+                "2": "Follows very few instructions and misses major requirements.",
+                "3": "Follows some requirements but misses at least one important instruction.",
+                "4": "Follows nearly all instructions with a minor deviation.",
+                "5": "Follows all explicit instructions and constraints."
+            },
+            "boundary_rule": "Do not automatically penalize factual accuracy, relevance, or clarity for a formatting failure. Evaluate those dimensions independently."
+        },
+        "relevance": {
+            "description": "Measures how directly the response addresses the subject and intent of the prompt.",
+            "evaluation_focus": "Topical alignment and absence of unrelated information.",
+            "scoring_guidelines": {
+                "1": "Entirely unrelated to the requested topic.",
+                "2": "Mostly unrelated, with only a small connection to the prompt.",
+                "3": "Partially addresses the topic but includes substantial irrelevant content.",
+                "4": "Directly addresses the topic with minor irrelevant content.",
+                "5": "Directly and consistently addresses the requested topic."
+            },
+            "boundary_rule": "A response can be relevant even when its factual answer is incorrect. Evaluate topical alignment separately from factual accuracy."
+        },
+        "completeness": {
+            "description": "Measures whether the response covers all the information requested by the prompt.",
+            "evaluation_focus": "Coverage of required points, explanations, and requested components.",
+            "scoring_guidelines": {
+                "1": "Provides almost none of the required information.",
+                "2": "Provides a small portion of the required information.",
+                "3": "Covers some requirements but leaves important requested information out.",
+                "4": "Covers nearly all required information, with a minor omission.",
+                "5": "Covers all requested information and required components."
+            },
+            "boundary_rule": "Evaluate coverage rather than factual correctness. A response may cover the requested answer in form but still receive a low factual accuracy score."
+        },
+        "clarity": {
+            "description": "Measures how understandable and clearly communicated the response is.",
+            "evaluation_focus": "Readability, sentence structure, coherence, and understandable wording.",
+            "scoring_guidelines": {
+                "1": "Extremely difficult to understand.",
+                "2": "Frequently unclear or poorly organized.",
+                "3": "Understandable overall but contains noticeable communication problems.",
+                "4": "Clear and understandable, with minor wording or organization issues.",
+                "5": "Very clear, coherent, and easy to understand."
+            },
+            "boundary_rule": "Do not penalize a response simply for failing a requested bullet-point or formatting constraint. That belongs primarily to instruction following unless readability itself is affected."
+        }
+    }
+}

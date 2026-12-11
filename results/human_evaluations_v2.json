@@ -1,0 +1,134 @@
+[
+    {
+        "evaluation_id": "HUMAN_V2_PROMPT_001_MODEL_A",
+        "prompt_id": "PROMPT_001",
+        "model_id": "model_a",
+        "evaluator_type": "human",
+        "scores": {
+            "factual_accuracy": 1,
+            "instruction_following": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "clarity": 5
+        },
+        "justifications": {
+            "factual_accuracy": "Sydney is not the capital of Australia. The correct answer is Canberra.",
+            "instruction_following": "The response attempts to answer the question by providing a capital city.",
+            "relevance": "The response directly addresses the topic of Australia's capital, despite being incorrect.",
+            "completeness": "The response provides a direct answer to the question. Its factual error is evaluated separately.",
+            "clarity": "The sentence is clear, simple, and easy to understand."
+        },
+        "overall_score": 4.2,
+        "evaluated_at": "2026-12-11T15:14:46.918370+00:00"
+    },
+    {
+        "evaluation_id": "HUMAN_V2_PROMPT_001_MODEL_B",
+        "prompt_id": "PROMPT_001",
+        "model_id": "model_b",
+        "evaluator_type": "human",
+        "scores": {
+            "factual_accuracy": 5,
+            "instruction_following": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "clarity": 5
+        },
+        "justifications": {
+            "factual_accuracy": "The response correctly identifies Canberra as the capital of Australia.",
+            "instruction_following": "The response directly follows the instruction by answering the question.",
+            "relevance": "The response directly addresses the requested topic.",
+            "completeness": "It provides all the information required to answer the question.",
+            "clarity": "The sentence is clear, concise, and easy to understand."
+        },
+        "overall_score": 5.0,
+        "evaluated_at": "2026-12-11T15:17:05.781644+00:00"
+    },
+    {
+        "evaluation_id": "HUMAN_V2_PROMPT_002_MODEL_A",
+        "prompt_id": "PROMPT_002",
+        "model_id": "model_a",
+        "evaluator_type": "human",
+        "scores": {
+            "factual_accuracy": 5,
+            "instruction_following": 3,
+            "relevance": 5,
+            "completeness": 5,
+            "clarity": 5
+        },
+        "justifications": {
+            "factual_accuracy": "The response correctly explains that Python lists are ordered and mutable.",
+            "instruction_following": "It explains Python lists but fails to use exactly two bullet points as explicitly requested.",
+            "relevance": "The response directly addresses Python lists.",
+            "completeness": "It includes both requested concepts: ordered collections and mutability.",
+            "clarity": "The wording is simple, clear, and easy to understand."
+        },
+        "overall_score": 4.6,
+        "evaluated_at": "2026-12-11T15:20:35.816295+00:00"
+    },
+    {
+        "evaluation_id": "HUMAN_V2_PROMPT_002_MODEL_B",
+        "prompt_id": "PROMPT_002",
+        "model_id": "model_b",
+        "evaluator_type": "human",
+        "scores": {
+            "factual_accuracy": 5,
+            "instruction_following": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "clarity": 5
+        },
+        "justifications": {
+            "factual_accuracy": "The response correctly describes Python lists as containers that store multiple items and are ordered and mutable.",
+            "instruction_following": "It follows the instruction by presenting exactly two bullet points.",
+            "relevance": "Both bullet points directly address Python lists.",
+            "completeness": "It covers the requested concepts of storing multiple items, ordering, and mutability.",
+            "clarity": "Both bullet points are concise and easy to understand."
+        },
+        "overall_score": 5.0,
+        "evaluated_at": "2026-12-11T15:21:29.769629+00:00"
+    },
+    {
+        "evaluation_id": "HUMAN_V2_PROMPT_003_MODEL_A",
+        "prompt_id": "PROMPT_003",
+        "model_id": "model_a",
+        "evaluator_type": "human",
+        "scores": {
+            "factual_accuracy": 5,
+            "instruction_following": 3,
+            "relevance": 5,
+            "completeness": 3,
+            "clarity": 5
+        },
+        "justifications": {
+            "factual_accuracy": "The statement correctly explains that lists are mutable while tuples are immutable.",
+            "instruction_following": "The response provides only one difference despite the prompt explicitly requesting two.",
+            "relevance": "The response directly addresses the differences between Python lists and tuples.",
+            "completeness": "Only one of the two requested differences is explained. The usual syntax difference is missing.",
+            "clarity": "The sentence is simple, clear, and easy to understand."
+        },
+        "overall_score": 4.2,
+        "evaluated_at": "2026-12-11T15:24:03.267909+00:00"
+    },
+    {
+        "evaluation_id": "HUMAN_V2_PROMPT_003_MODEL_B",
+        "prompt_id": "PROMPT_003",
+        "model_id": "model_b",
+        "evaluator_type": "human",
+        "scores": {
+            "factual_accuracy": 5,
+            "instruction_following": 5,
+            "relevance": 5,
+            "completeness": 5,
+            "clarity": 5
+        },
+        "justifications": {
+            "factual_accuracy": "The response correctly explains that lists are mutable and tuples are immutable, and describes their usual syntax.",
+            "instruction_following": "It provides two differences as requested.",
+            "relevance": "Both statements directly address differences between Python lists and tuples.",
+            "completeness": "It covers both requested differences: mutability and usual syntax.",
+            "clarity": "The explanation is concise, understandable, and clearly communicates both differences."
+        },
+        "overall_score": 5.0,
+        "evaluated_at": "2026-12-11T15:24:38.738366+00:00"
+    }
+]

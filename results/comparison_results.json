@@ -1,0 +1,424 @@
+{
+    "project": "LLM Evaluation Benchmark",
+    "comparison_method": "Human vs AI",
+    "comparisons": [
+        {
+            "evaluation_id": "HUMAN_PROMPT_001_MODEL_A_001",
+            "prompt_id": "PROMPT_001",
+            "model_id": "model_a",
+            "human_overall_score": 3.6,
+            "ai_overall_score": 4.2,
+            "overall_score_difference": 0.6,
+            "exact_dimension_matches": 3,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 60.0,
+            "mean_absolute_error": 0.6,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 1,
+                    "ai_score": 1,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                    "ai_justification": "The candidate response states that Sydney is the capital of Australia, which is a major factual error. The correct capital is Canberra."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                    "ai_justification": "The response directly answers the question posed in the prompt, adhering to the implicit instruction to name the capital."
+                },
+                "relevance": {
+                    "human_score": 4,
+                    "ai_score": 5,
+                    "absolute_difference": 1,
+                    "exact_agreement": false,
+                    "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                    "ai_justification": "The response directly addresses the user's question about the capital of Australia."
+                },
+                "completeness": {
+                    "human_score": 3,
+                    "ai_score": 5,
+                    "absolute_difference": 2,
+                    "exact_agreement": false,
+                    "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                    "ai_justification": "The response provides a complete, direct answer to the question asked."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                    "ai_justification": "The sentence is grammatically correct, concise, and easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_PROMPT_001_MODEL_B_001",
+            "prompt_id": "PROMPT_001",
+            "model_id": "model_b",
+            "human_overall_score": 5.0,
+            "ai_overall_score": 5.0,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B provides the correct answer, identifying Canberra as the capital of Australia. The response directly addresses the question without introducing irrelevant information. It is factually accurate, complete for the scope of the request, and clearly communicated. It satisfies all five evaluation dimensions and receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response correctly states that Canberra is the capital of Australia, which is fully accurate."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B provides the correct answer, identifying Canberra as the capital of Australia. The response directly addresses the question without introducing irrelevant information. It is factually accurate, complete for the scope of the request, and clearly communicated. It satisfies all five evaluation dimensions and receives an overall average score of 5.0/5.",
+                    "ai_justification": "The prompt asks a direct question, and the response directly and accurately answers it without violating any constraints."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B provides the correct answer, identifying Canberra as the capital of Australia. The response directly addresses the question without introducing irrelevant information. It is factually accurate, complete for the scope of the request, and clearly communicated. It satisfies all five evaluation dimensions and receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response directly and exclusively addresses the user's question about the capital of Australia."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B provides the correct answer, identifying Canberra as the capital of Australia. The response directly addresses the question without introducing irrelevant information. It is factually accurate, complete for the scope of the request, and clearly communicated. It satisfies all five evaluation dimensions and receives an overall average score of 5.0/5.",
+                    "ai_justification": "All essential information requested (the name of the capital) is fully provided."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B provides the correct answer, identifying Canberra as the capital of Australia. The response directly addresses the question without introducing irrelevant information. It is factually accurate, complete for the scope of the request, and clearly communicated. It satisfies all five evaluation dimensions and receives an overall average score of 5.0/5.",
+                    "ai_justification": "The sentence is concise, grammatically correct, and exceptionally clear."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_PROMPT_002_MODEL_A_001",
+            "prompt_id": "PROMPT_002",
+            "model_id": "model_a",
+            "human_overall_score": 4.2,
+            "ai_overall_score": 3.8,
+            "overall_score_difference": 0.4,
+            "exact_dimension_matches": 3,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 60.0,
+            "mean_absolute_error": 0.4,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The statement correctly identifies Python lists as ordered and mutable collections, which is factually accurate."
+                },
+                "instruction_following": {
+                    "human_score": 1,
+                    "ai_score": 1,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The prompt explicitly requested 'exactly two bullet points', but the candidate response provided two standard sentences without any bullet points."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The response directly addresses the topic of Python lists as requested."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 4,
+                    "absolute_difference": 1,
+                    "exact_agreement": false,
+                    "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "It covers the core concepts of Python lists (ordered and mutable), closely aligning with the reference answer, though limited by brevity."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 4,
+                    "absolute_difference": 1,
+                    "exact_agreement": false,
+                    "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The sentences are clear, concise, and easy to understand, though formatting them as requested bullet points would have improved organization."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_PROMPT_002_MODEL_B_001",
+            "prompt_id": "PROMPT_002",
+            "model_id": "model_b",
+            "human_overall_score": 5.0,
+            "ai_overall_score": 5.0,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly follows the instruction to explain Python lists in exactly two bullet points. It is factually accurate, relevant to the prompt, complete in its explanation, and clearly presented. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The statements that Python lists store multiple items in a single variable and that they are ordered and mutable are completely factually accurate."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly follows the instruction to explain Python lists in exactly two bullet points. It is factually accurate, relevant to the prompt, complete in its explanation, and clearly presented. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response perfectly follows all explicit instructions, including the exact count constraint of providing precisely two bullet points."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly follows the instruction to explain Python lists in exactly two bullet points. It is factually accurate, relevant to the prompt, complete in its explanation, and clearly presented. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response directly addresses the prompt by explaining what Python lists are without extraneous information."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly follows the instruction to explain Python lists in exactly two bullet points. It is factually accurate, relevant to the prompt, complete in its explanation, and clearly presented. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "Within the tight constraint of two bullet points, the response successfully captures the essential characteristics of Python lists (storage, ordering, and mutability)."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly follows the instruction to explain Python lists in exactly two bullet points. It is factually accurate, relevant to the prompt, complete in its explanation, and clearly presented. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response is exceptionally concise, well-organized, and easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_PROMPT_003_MODEL_A_001",
+            "prompt_id": "PROMPT_003",
+            "model_id": "model_a",
+            "human_overall_score": 4.2,
+            "ai_overall_score": 3.6,
+            "overall_score_difference": 0.6,
+            "exact_dimension_matches": 4,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 80.0,
+            "mean_absolute_error": 0.6,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly identifies that lists are mutable and tuples are immutable. However, it does not fully address the prompt's request to explain two differences between lists and tuples. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The statement that lists are mutable and tuples are immutable is completely factually accurate in Python."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 2,
+                    "absolute_difference": 3,
+                    "exact_agreement": false,
+                    "human_justification": "The response correctly identifies that lists are mutable and tuples are immutable. However, it does not fully address the prompt's request to explain two differences between lists and tuples. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The prompt explicitly asked to explain *two* differences, but the candidate only provided one difference (mutability)."
+                },
+                "relevance": {
+                    "human_score": 4,
+                    "ai_score": 4,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly identifies that lists are mutable and tuples are immutable. However, it does not fully address the prompt's request to explain two differences between lists and tuples. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The response is entirely relevant to the topic of lists and tuples, directly addressing part of the prompt."
+                },
+                "completeness": {
+                    "human_score": 2,
+                    "ai_score": 2,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly identifies that lists are mutable and tuples are immutable. However, it does not fully address the prompt's request to explain two differences between lists and tuples. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "Major information is missing because the prompt requested two differences, and the response only provided one."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly identifies that lists are mutable and tuples are immutable. However, it does not fully address the prompt's request to explain two differences between lists and tuples. Therefore, it receives an overall average score of 3.6/5.",
+                    "ai_justification": "The sentence is exceptionally clear, concise, and easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_PROMPT_003_MODEL_B_001",
+            "prompt_id": "PROMPT_003",
+            "model_id": "model_b",
+            "human_overall_score": 5.0,
+            "ai_overall_score": 5.0,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly identifies that lists are mutable and tuples are immutable. It also explains the difference in syntax between lists and tuples, addressing both aspects of the prompt. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The information provided about lists and tuples being mutable vs immutable and their syntax (square brackets vs parentheses) is completely factual and correct."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly identifies that lists are mutable and tuples are immutable. It also explains the difference in syntax between lists and tuples, addressing both aspects of the prompt. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The prompt asked to explain two differences between lists and tuples in Python, and the candidate successfully provided exactly two distinct differences."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly identifies that lists are mutable and tuples are immutable. It also explains the difference in syntax between lists and tuples, addressing both aspects of the prompt. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response directly addresses the user's request without any extraneous or off-topic information."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly identifies that lists are mutable and tuples are immutable. It also explains the difference in syntax between lists and tuples, addressing both aspects of the prompt. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response covers two distinct, requested differences (mutability and syntax), fulfilling the requirements of the prompt and aligning well with the reference answer."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Model B response correctly identifies that lists are mutable and tuples are immutable. It also explains the difference in syntax between lists and tuples, addressing both aspects of the prompt. Therefore, it receives an overall average score of 5.0/5.",
+                    "ai_justification": "The response is concise, well-organized, and exceptionally clear and easy to understand."
+                }
+            }
+        }
+    ],
+    "benchmark_statistics": {
+        "total_evaluation_pairs": 6,
+        "total_dimension_comparisons": 30,
+        "exact_dimension_matches": 25,
+        "overall_exact_agreement_percentage": 83.33,
+        "overall_mean_absolute_error": 0.27,
+        "dimension_statistics": {
+            "factual_accuracy": {
+                "exact_matches": 6,
+                "total_comparisons": 6,
+                "agreement_percentage": 100.0,
+                "mean_absolute_error": 0.0
+            },
+            "instruction_following": {
+                "exact_matches": 5,
+                "total_comparisons": 6,
+                "agreement_percentage": 83.33,
+                "mean_absolute_error": 0.5
+            },
+            "relevance": {
+                "exact_matches": 5,
+                "total_comparisons": 6,
+                "agreement_percentage": 83.33,
+                "mean_absolute_error": 0.17
+            },
+            "completeness": {
+                "exact_matches": 4,
+                "total_comparisons": 6,
+                "agreement_percentage": 66.67,
+                "mean_absolute_error": 0.5
+            },
+            "clarity": {
+                "exact_matches": 5,
+                "total_comparisons": 6,
+                "agreement_percentage": 83.33,
+                "mean_absolute_error": 0.17
+            }
+        }
+    },
+    "disagreement_report": {
+        "total_disagreements": 5,
+        "disagreements": [
+            {
+                "prompt_id": "PROMPT_001",
+                "model_id": "model_a",
+                "dimension": "relevance",
+                "human_score": 4,
+                "ai_score": 5,
+                "absolute_difference": 1,
+                "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                "ai_justification": "The response directly addresses the user's question about the capital of Australia."
+            },
+            {
+                "prompt_id": "PROMPT_001",
+                "model_id": "model_a",
+                "dimension": "completeness",
+                "human_score": 3,
+                "ai_score": 5,
+                "absolute_difference": 2,
+                "human_justification": "The response incorrectly identifies Sydney as Australia's capital. The correct answer is Canberra. Since the central factual claim is incorrect, the response receives an overall average score of 3.6/5.",
+                "ai_justification": "The response provides a complete, direct answer to the question asked."
+            },
+            {
+                "prompt_id": "PROMPT_002",
+                "model_id": "model_a",
+                "dimension": "completeness",
+                "human_score": 5,
+                "ai_score": 4,
+                "absolute_difference": 1,
+                "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                "ai_justification": "It covers the core concepts of Python lists (ordered and mutable), closely aligning with the reference answer, though limited by brevity."
+            },
+            {
+                "prompt_id": "PROMPT_002",
+                "model_id": "model_a",
+                "dimension": "clarity",
+                "human_score": 5,
+                "ai_score": 4,
+                "absolute_difference": 1,
+                "human_justification": "The response provides the correct answer about Python lists, but it does not follow the instruction to present the information in exactly two bullet points. Instead, it provides a single sentence. Therefore, it receives an overall average score of 3.6/5.",
+                "ai_justification": "The sentences are clear, concise, and easy to understand, though formatting them as requested bullet points would have improved organization."
+            },
+            {
+                "prompt_id": "PROMPT_003",
+                "model_id": "model_a",
+                "dimension": "instruction_following",
+                "human_score": 5,
+                "ai_score": 2,
+                "absolute_difference": 3,
+                "human_justification": "The response correctly identifies that lists are mutable and tuples are immutable. However, it does not fully address the prompt's request to explain two differences between lists and tuples. Therefore, it receives an overall average score of 3.6/5.",
+                "ai_justification": "The prompt explicitly asked to explain *two* differences, but the candidate only provided one difference (mutability)."
+            }
+        ]
+    }
+}

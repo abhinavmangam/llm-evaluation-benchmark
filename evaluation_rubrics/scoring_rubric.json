@@ -1,0 +1,63 @@
+
+{
+  "rubric_version": "1.0",
+  "scoring_scale": {
+    "1": "Very poor",
+    "2": "Poor",
+    "3": "Acceptable",
+    "4": "Good",
+    "5": "Excellent"
+  },
+  "dimensions": {
+    "factual_accuracy": {
+      "description": "Measures whether the response contains correct and supported information.",
+      "scoring_guidelines": {
+        "1": "Mostly incorrect or fabricated information.",
+        "2": "Contains significant factual errors.",
+        "3": "Generally correct but contains some inaccuracies.",
+        "4": "Accurate with minor omissions or imprecision.",
+        "5": "Fully accurate and well supported."
+      }
+    },
+    "instruction_following": {
+      "description": "Measures whether the response follows the user's explicit instructions.",
+      "scoring_guidelines": {
+        "1": "Completely ignores the instructions.",
+        "2": "Follows very few instructions.",
+        "3": "Follows the main instruction but misses important constraints.",
+        "4": "Follows nearly all instructions.",
+        "5": "Fully follows all applicable instructions."
+      }
+    },
+    "relevance": {
+      "description": "Measures how directly the response addresses the user's request.",
+      "scoring_guidelines": {
+        "1": "Completely unrelated.",
+        "2": "Mostly irrelevant.",
+        "3": "Partially addresses the request.",
+        "4": "Directly addresses the request with minor deviations.",
+        "5": "Fully relevant and focused."
+      }
+    },
+    "completeness": {
+      "description": "Measures whether the response includes all important requested information.",
+      "scoring_guidelines": {
+        "1": "Almost all essential information is missing.",
+        "2": "Major information is missing.",
+        "3": "Some important information is missing.",
+        "4": "Nearly all necessary information is included.",
+        "5": "All essential requested information is included."
+      }
+    },
+    "clarity": {
+      "description": "Measures whether the response is understandable and well organized.",
+      "scoring_guidelines": {
+        "1": "Very difficult to understand.",
+        "2": "Poorly organized or confusing.",
+        "3": "Understandable but has clarity issues.",
+        "4": "Clear and well organized.",
+        "5": "Exceptionally clear and easy to understand."
+      }
+    }
+  }
+}

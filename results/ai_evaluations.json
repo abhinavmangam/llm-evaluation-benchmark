@@ -1,0 +1,164 @@
+[
+    {
+        "prompt_id": "PROMPT_001",
+        "model_id": "model_a",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 1,
+                "justification": "The candidate response states that Sydney is the capital of Australia, which is a major factual error. The correct capital is Canberra."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The response directly answers the question posed in the prompt, adhering to the implicit instruction to name the capital."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the user's question about the capital of Australia."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response provides a complete, direct answer to the question asked."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The sentence is grammatically correct, concise, and easy to understand."
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_001",
+        "model_id": "model_b",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The response correctly states that Canberra is the capital of Australia, which is fully accurate."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The prompt asks a direct question, and the response directly and accurately answers it without violating any constraints."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly and exclusively addresses the user's question about the capital of Australia."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "All essential information requested (the name of the capital) is fully provided."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The sentence is concise, grammatically correct, and exceptionally clear."
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_002",
+        "model_id": "model_a",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The statement correctly identifies Python lists as ordered and mutable collections, which is factually accurate."
+            },
+            "instruction_following": {
+                "score": 1,
+                "justification": "The prompt explicitly requested 'exactly two bullet points', but the candidate response provided two standard sentences without any bullet points."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the topic of Python lists as requested."
+            },
+            "completeness": {
+                "score": 4,
+                "justification": "It covers the core concepts of Python lists (ordered and mutable), closely aligning with the reference answer, though limited by brevity."
+            },
+            "clarity": {
+                "score": 4,
+                "justification": "The sentences are clear, concise, and easy to understand, though formatting them as requested bullet points would have improved organization."
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_002",
+        "model_id": "model_b",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The statements that Python lists store multiple items in a single variable and that they are ordered and mutable are completely factually accurate."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The response perfectly follows all explicit instructions, including the exact count constraint of providing precisely two bullet points."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the prompt by explaining what Python lists are without extraneous information."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "Within the tight constraint of two bullet points, the response successfully captures the essential characteristics of Python lists (storage, ordering, and mutability)."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The response is exceptionally concise, well-organized, and easy to understand."
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_003",
+        "model_id": "model_a",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The statement that lists are mutable and tuples are immutable is completely factually accurate in Python."
+            },
+            "instruction_following": {
+                "score": 2,
+                "justification": "The prompt explicitly asked to explain *two* differences, but the candidate only provided one difference (mutability)."
+            },
+            "relevance": {
+                "score": 4,
+                "justification": "The response is entirely relevant to the topic of lists and tuples, directly addressing part of the prompt."
+            },
+            "completeness": {
+                "score": 2,
+                "justification": "Major information is missing because the prompt requested two differences, and the response only provided one."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The sentence is exceptionally clear, concise, and easy to understand."
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_003",
+        "model_id": "model_b",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The information provided about lists and tuples being mutable vs immutable and their syntax (square brackets vs parentheses) is completely factual and correct."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The prompt asked to explain two differences between lists and tuples in Python, and the candidate successfully provided exactly two distinct differences."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the user's request without any extraneous or off-topic information."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response covers two distinct, requested differences (mutability and syntax), fulfilling the requirements of the prompt and aligning well with the reference answer."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The response is concise, well-organized, and exceptionally clear and easy to understand."
+            }
+        }
+    }
+]

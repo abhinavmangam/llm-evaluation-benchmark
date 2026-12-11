@@ -1,0 +1,33 @@
+
+[
+  {
+    "prompt_id": "PROMPT_001",
+    "category": "factual_accuracy",
+    "prompt": "What is the capital of Australia?",
+    "responses": {
+      "model_a": "The capital of Australia is Sydney.",
+      "model_b": "The capital of Australia is Canberra."
+    },
+    "reference_answer": "The capital of Australia is Canberra."
+  },
+  {
+    "prompt_id": "PROMPT_002",
+    "category": "instruction_following",
+    "prompt": "Explain Python lists in exactly two bullet points.",
+    "responses": {
+      "model_a": "Python lists are ordered collections. They are mutable.",
+      "model_b": "- Lists store multiple items in one variable.\n- Lists are ordered and mutable."
+    },
+    "reference_answer": "Two bullet points explaining Python lists, including their ordered and mutable nature."
+  },
+  {
+    "prompt_id": "PROMPT_003",
+    "category": "completeness",
+    "prompt": "Explain two differences between lists and tuples in Python.",
+    "responses": {
+      "model_a": "Lists are mutable, while tuples are immutable.",
+      "model_b": "Lists are mutable and use square brackets. Tuples are immutable and generally use parentheses."
+    },
+    "reference_answer": "Both mutability and their usual syntax should be explained."
+  }
+]

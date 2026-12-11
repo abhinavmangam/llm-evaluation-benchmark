@@ -1,0 +1,394 @@
+{
+    "project": "LLM Evaluation Benchmark",
+    "comparison_method": "Human vs AI",
+    "comparisons": [
+        {
+            "evaluation_id": "HUMAN_V2_PROMPT_001_MODEL_A",
+            "prompt_id": "PROMPT_001",
+            "model_id": "model_a",
+            "human_overall_score": 4.2,
+            "ai_overall_score": 4.2,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 1,
+                    "ai_score": 1,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Sydney is not the capital of Australia. The correct answer is Canberra.",
+                    "ai_justification": "The response incorrectly states that Sydney is the capital of Australia, whereas the actual capital is Canberra. This is a major factual error."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response attempts to answer the question by providing a capital city.",
+                    "ai_justification": "The prompt contains a simple question with no special formatting, constraints, or structural instructions, and the response directly answers it."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response directly addresses the topic of Australia's capital, despite being incorrect.",
+                    "ai_justification": "The response directly addresses the subject and intent of the prompt by naming a major Australian city in response to a question about Australia's capital."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response provides a direct answer to the question. Its factual error is evaluated separately.",
+                    "ai_justification": "The prompt asks for a single piece of information (the capital of Australia), and the response provides a complete answer to that question, even though the fact is incorrect."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The sentence is clear, simple, and easy to understand.",
+                    "ai_justification": "The sentence is grammatically correct, well-structured, coherent, and very easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_V2_PROMPT_001_MODEL_B",
+            "prompt_id": "PROMPT_001",
+            "model_id": "model_b",
+            "human_overall_score": 5.0,
+            "ai_overall_score": 5.0,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly identifies Canberra as the capital of Australia.",
+                    "ai_justification": "The factual claim that the capital of Australia is Canberra is completely correct."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response directly follows the instruction by answering the question.",
+                    "ai_justification": "The prompt asks a straightforward question without explicit formatting or structural constraints, and the response directly and successfully answers it."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response directly addresses the requested topic.",
+                    "ai_justification": "The response directly and completely addresses the subject and intent of the prompt."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "It provides all the information required to answer the question.",
+                    "ai_justification": "The response provides all the requested information needed to answer the prompt."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The sentence is clear, concise, and easy to understand.",
+                    "ai_justification": "The response is clear, coherent, and very easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_V2_PROMPT_002_MODEL_A",
+            "prompt_id": "PROMPT_002",
+            "model_id": "model_a",
+            "human_overall_score": 4.6,
+            "ai_overall_score": 4.0,
+            "overall_score_difference": 0.6,
+            "exact_dimension_matches": 3,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 60.0,
+            "mean_absolute_error": 0.6,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly explains that Python lists are ordered and mutable.",
+                    "ai_justification": "All factual claims made about Python lists (that they are ordered collections and mutable) are completely correct."
+                },
+                "instruction_following": {
+                    "human_score": 3,
+                    "ai_score": 1,
+                    "absolute_difference": 2,
+                    "exact_agreement": false,
+                    "human_justification": "It explains Python lists but fails to use exactly two bullet points as explicitly requested.",
+                    "ai_justification": "The prompt explicitly requested 'exactly two bullet points', but the candidate response provided standard sentences with no bullet points or list markers."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response directly addresses Python lists.",
+                    "ai_justification": "The response directly addresses the requested topic of Python lists without any unrelated information."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 4,
+                    "absolute_difference": 1,
+                    "exact_agreement": false,
+                    "human_justification": "It includes both requested concepts: ordered collections and mutability.",
+                    "ai_justification": "The response covers the key properties of Python lists (ordered and mutable), but is slightly concise in its explanations."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The wording is simple, clear, and easy to understand.",
+                    "ai_justification": "The sentences are clear, concise, and very easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_V2_PROMPT_002_MODEL_B",
+            "prompt_id": "PROMPT_002",
+            "model_id": "model_b",
+            "human_overall_score": 5.0,
+            "ai_overall_score": 5.0,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly describes Python lists as containers that store multiple items and are ordered and mutable.",
+                    "ai_justification": "All factual claims made about Python lists (storing multiple items in one variable, being ordered, and being mutable) are entirely correct."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "It follows the instruction by presenting exactly two bullet points.",
+                    "ai_justification": "The response strictly follows the prompt by explaining Python lists in exactly two bullet points."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Both bullet points directly address Python lists.",
+                    "ai_justification": "The response directly addresses the requested topic of Python lists without any irrelevant information."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "It covers the requested concepts of storing multiple items, ordering, and mutability.",
+                    "ai_justification": "The response covers the core aspects of Python lists requested and expected by the prompt."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Both bullet points are concise and easy to understand.",
+                    "ai_justification": "The statements are concise, coherent, and very clear to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_V2_PROMPT_003_MODEL_A",
+            "prompt_id": "PROMPT_003",
+            "model_id": "model_a",
+            "human_overall_score": 4.2,
+            "ai_overall_score": 4.2,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The statement correctly explains that lists are mutable while tuples are immutable.",
+                    "ai_justification": "The statement that lists are mutable and tuples are immutable is completely factually correct in Python."
+                },
+                "instruction_following": {
+                    "human_score": 3,
+                    "ai_score": 3,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response provides only one difference despite the prompt explicitly requesting two.",
+                    "ai_justification": "The prompt asked to explain *two* differences between lists and tuples. The candidate only provided one difference (mutability vs immutability), missing the requested quantity."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response directly addresses the differences between Python lists and tuples.",
+                    "ai_justification": "The response directly addresses the topic of differences between lists and tuples in Python."
+                },
+                "completeness": {
+                    "human_score": 3,
+                    "ai_score": 3,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Only one of the two requested differences is explained. The usual syntax difference is missing.",
+                    "ai_justification": "The prompt explicitly requested *two* differences, but the response only provided one. Therefore, it is incomplete regarding the requested quantity of points."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The sentence is simple, clear, and easy to understand.",
+                    "ai_justification": "The single sentence provided is exceptionally clear, concise, and easy to understand."
+                }
+            }
+        },
+        {
+            "evaluation_id": "HUMAN_V2_PROMPT_003_MODEL_B",
+            "prompt_id": "PROMPT_003",
+            "model_id": "model_b",
+            "human_overall_score": 5.0,
+            "ai_overall_score": 5.0,
+            "overall_score_difference": 0.0,
+            "exact_dimension_matches": 5,
+            "dimension_count": 5,
+            "dimension_agreement_percentage": 100.0,
+            "mean_absolute_error": 0.0,
+            "dimensions": {
+                "factual_accuracy": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The response correctly explains that lists are mutable and tuples are immutable, and describes their usual syntax.",
+                    "ai_justification": "All factual claims regarding lists (mutable, square brackets) and tuples (immutable, parentheses) are completely correct in Python."
+                },
+                "instruction_following": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "It provides two differences as requested.",
+                    "ai_justification": "The prompt asks to explain two differences between lists and tuples. The response provides two clear differences (mutability and syntax)."
+                },
+                "relevance": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "Both statements directly address differences between Python lists and tuples.",
+                    "ai_justification": "The response directly and exclusively addresses the differences between lists and tuples in Python."
+                },
+                "completeness": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "It covers both requested differences: mutability and usual syntax.",
+                    "ai_justification": "The prompt asks for two differences. The response provides two distinct and accurate differences, covering the expected points."
+                },
+                "clarity": {
+                    "human_score": 5,
+                    "ai_score": 5,
+                    "absolute_difference": 0,
+                    "exact_agreement": true,
+                    "human_justification": "The explanation is concise, understandable, and clearly communicates both differences.",
+                    "ai_justification": "The response is concise, well-structured, and very easy to understand."
+                }
+            }
+        }
+    ],
+    "benchmark_statistics": {
+        "total_evaluation_pairs": 6,
+        "total_dimension_comparisons": 30,
+        "exact_dimension_matches": 28,
+        "overall_exact_agreement_percentage": 93.33,
+        "overall_mean_absolute_error": 0.1,
+        "dimension_statistics": {
+            "factual_accuracy": {
+                "exact_matches": 6,
+                "total_comparisons": 6,
+                "agreement_percentage": 100.0,
+                "mean_absolute_error": 0.0
+            },
+            "instruction_following": {
+                "exact_matches": 5,
+                "total_comparisons": 6,
+                "agreement_percentage": 83.33,
+                "mean_absolute_error": 0.33
+            },
+            "relevance": {
+                "exact_matches": 6,
+                "total_comparisons": 6,
+                "agreement_percentage": 100.0,
+                "mean_absolute_error": 0.0
+            },
+            "completeness": {
+                "exact_matches": 5,
+                "total_comparisons": 6,
+                "agreement_percentage": 83.33,
+                "mean_absolute_error": 0.17
+            },
+            "clarity": {
+                "exact_matches": 6,
+                "total_comparisons": 6,
+                "agreement_percentage": 100.0,
+                "mean_absolute_error": 0.0
+            }
+        }
+    },
+    "disagreement_report": {
+        "total_disagreements": 2,
+        "disagreements": [
+            {
+                "prompt_id": "PROMPT_002",
+                "model_id": "model_a",
+                "dimension": "instruction_following",
+                "human_score": 3,
+                "ai_score": 1,
+                "absolute_difference": 2,
+                "human_justification": "It explains Python lists but fails to use exactly two bullet points as explicitly requested.",
+                "ai_justification": "The prompt explicitly requested 'exactly two bullet points', but the candidate response provided standard sentences with no bullet points or list markers."
+            },
+            {
+                "prompt_id": "PROMPT_002",
+                "model_id": "model_a",
+                "dimension": "completeness",
+                "human_score": 5,
+                "ai_score": 4,
+                "absolute_difference": 1,
+                "human_justification": "It includes both requested concepts: ordered collections and mutability.",
+                "ai_justification": "The response covers the key properties of Python lists (ordered and mutable), but is slightly concise in its explanations."
+            }
+        ]
+    }
+}

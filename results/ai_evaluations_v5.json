@@ -1,0 +1,382 @@
+[
+    {
+        "prompt_id": "PROMPT_001",
+        "model_id": "model_a",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 1,
+                "justification": "The response contains a major factual error by stating that the capital of Australia is Sydney, whereas the actual capital is Canberra."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The prompt does not contain any special formatting or constraint instructions, and the response directly attempts to answer the question."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the subject and intent of the prompt (identifying the capital of Australia), despite being factually incorrect."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response provides a direct answer identifying a capital city as requested by the prompt."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The sentence structure is simple, direct, and completely understandable."
+            }
+        },
+        "requirement_assessments": [
+            {
+                "requirement_id": "REQ_001",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Provide a direct answer identifying a capital city as the capital of Australia.",
+                "status": "met",
+                "evidence": "The candidate response provides a direct statement identifying a capital city ('Sydney') as the capital of Australia."
+            }
+        ],
+        "requirement_coverage": {
+            "total_requirements": 1,
+            "met": 1,
+            "partially_met": 0,
+            "not_met": 0,
+            "coverage_percentage": 100.0,
+            "dimension_results": {
+                "completeness": {
+                    "total_requirements": 1,
+                    "coverage_percentage": 100.0
+                }
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_001",
+        "model_id": "model_b",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The factual claim that Canberra is the capital of Australia is entirely correct."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The response successfully answers the direct question asked in the prompt without violating any constraints."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly and accurately addresses the subject and intent of the prompt."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response provides all requested information by correctly identifying the capital of Australia."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The response is a single, clear, coherent, and easily understandable sentence."
+            }
+        },
+        "requirement_assessments": [
+            {
+                "requirement_id": "REQ_001",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Provide a direct answer identifying a capital city as the capital of Australia.",
+                "status": "met",
+                "evidence": "The response explicitly states: 'The capital of Australia is Canberra.'"
+            }
+        ],
+        "requirement_coverage": {
+            "total_requirements": 1,
+            "met": 1,
+            "partially_met": 0,
+            "not_met": 0,
+            "coverage_percentage": 100.0,
+            "dimension_results": {
+                "completeness": {
+                    "total_requirements": 1,
+                    "coverage_percentage": 100.0
+                }
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_002",
+        "model_id": "model_a",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "All factual claims made about Python lists (that they are ordered collections and mutable) are completely correct."
+            },
+            "instruction_following": {
+                "score": 1,
+                "justification": "The prompt explicitly requested the explanation in exactly two bullet points, but the candidate provided plain text sentences without any bullet points."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the topic of Python lists without any unrelated information."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response covers all requested conceptual information by explaining both that Python lists are ordered collections and that they are mutable."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The sentences are clear, concise, and very easy to understand, despite the missing bullet point formatting."
+            }
+        },
+        "requirement_assessments": [
+            {
+                "requirement_id": "REQ_002",
+                "dimension": "instruction_following",
+                "type": "format",
+                "description": "Present the explanation in exactly two bullet points.",
+                "status": "not_met",
+                "evidence": "The candidate response uses plain text sentences (\"Python lists are ordered collections. They are mutable.\") instead of bullet points."
+            },
+            {
+                "requirement_id": "REQ_003",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain that Python lists are ordered collections.",
+                "status": "met",
+                "evidence": "The candidate response states that \"Python lists are ordered collections.\""
+            },
+            {
+                "requirement_id": "REQ_004",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain that Python lists are mutable.",
+                "status": "met",
+                "evidence": "The candidate response states that lists \"are mutable.\""
+            }
+        ],
+        "requirement_coverage": {
+            "total_requirements": 3,
+            "met": 2,
+            "partially_met": 0,
+            "not_met": 1,
+            "coverage_percentage": 66.67,
+            "dimension_results": {
+                "instruction_following": {
+                    "total_requirements": 1,
+                    "coverage_percentage": 0.0
+                },
+                "completeness": {
+                    "total_requirements": 2,
+                    "coverage_percentage": 100.0
+                }
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_002",
+        "model_id": "model_b",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "All factual claims made about Python lists (storing multiple items, being ordered and mutable) are completely correct."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The response perfectly follows the explicit instruction to explain Python lists in exactly two bullet points."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly and concisely addresses the topic of Python lists without any irrelevant information."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response covers the essential concepts of Python lists, including that they are ordered and mutable collections."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The response is extremely clear, concise, and easy to understand."
+            }
+        },
+        "requirement_assessments": [
+            {
+                "requirement_id": "REQ_002",
+                "dimension": "instruction_following",
+                "type": "format",
+                "description": "Present the explanation in exactly two bullet points.",
+                "status": "met",
+                "evidence": "The response uses exactly two bullet points."
+            },
+            {
+                "requirement_id": "REQ_003",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain that Python lists are ordered collections.",
+                "status": "met",
+                "evidence": "The second bullet point explicitly states that lists are ordered."
+            },
+            {
+                "requirement_id": "REQ_004",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain that Python lists are mutable.",
+                "status": "met",
+                "evidence": "The second bullet point explicitly states that lists are mutable."
+            }
+        ],
+        "requirement_coverage": {
+            "total_requirements": 3,
+            "met": 3,
+            "partially_met": 0,
+            "not_met": 0,
+            "coverage_percentage": 100.0,
+            "dimension_results": {
+                "instruction_following": {
+                    "total_requirements": 1,
+                    "coverage_percentage": 100.0
+                },
+                "completeness": {
+                    "total_requirements": 2,
+                    "coverage_percentage": 100.0
+                }
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_003",
+        "model_id": "model_a",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "The factual claim that lists are mutable and tuples are immutable is entirely correct in Python."
+            },
+            "instruction_following": {
+                "score": 2,
+                "justification": "The prompt asked to explain two differences, but the response only provided one difference (mutability)."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly addresses the topic of differences between lists and tuples in Python."
+            },
+            "completeness": {
+                "score": 2,
+                "justification": "The response covers the difference in mutability, but misses the second required difference/point (such as syntax)."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The sentence is grammatically correct, concise, and extremely easy to understand."
+            }
+        },
+        "requirement_assessments": [
+            {
+                "requirement_id": "REQ_005",
+                "dimension": "instruction_following",
+                "type": "quantity",
+                "description": "Provide two distinct differences between Python lists and tuples.",
+                "status": "not_met",
+                "evidence": "The candidate response provides only one difference (mutability) instead of the requested two distinct differences."
+            },
+            {
+                "requirement_id": "REQ_006",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain the difference in mutability between Python lists and tuples.",
+                "status": "met",
+                "evidence": "The candidate response explicitly explains the difference in mutability ('Lists are mutable, while tuples are immutable')."
+            },
+            {
+                "requirement_id": "REQ_007",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain the usual syntax difference between Python lists and tuples.",
+                "status": "not_met",
+                "evidence": "The candidate response completely omits any mention of the syntax difference between lists and tuples."
+            }
+        ],
+        "requirement_coverage": {
+            "total_requirements": 3,
+            "met": 1,
+            "partially_met": 0,
+            "not_met": 2,
+            "coverage_percentage": 33.33,
+            "dimension_results": {
+                "instruction_following": {
+                    "total_requirements": 1,
+                    "coverage_percentage": 0.0
+                },
+                "completeness": {
+                    "total_requirements": 2,
+                    "coverage_percentage": 50.0
+                }
+            }
+        }
+    },
+    {
+        "prompt_id": "PROMPT_003",
+        "model_id": "model_b",
+        "evaluator_type": "ai",
+        "scores": {
+            "factual_accuracy": {
+                "score": 5,
+                "justification": "All factual statements regarding lists being mutable and using square brackets, and tuples being immutable and using parentheses, are completely correct in Python."
+            },
+            "instruction_following": {
+                "score": 5,
+                "justification": "The response successfully follows the explicit instruction to provide two differences between lists and tuples."
+            },
+            "relevance": {
+                "score": 5,
+                "justification": "The response directly and exclusively addresses the requested topic of differences between lists and tuples in Python."
+            },
+            "completeness": {
+                "score": 5,
+                "justification": "The response covers both requested differences: mutability and syntax (brackets vs parentheses)."
+            },
+            "clarity": {
+                "score": 5,
+                "justification": "The response is concise, clear, well-structured, and very easy to understand."
+            }
+        },
+        "requirement_assessments": [
+            {
+                "requirement_id": "REQ_005",
+                "dimension": "instruction_following",
+                "type": "quantity",
+                "description": "Provide two distinct differences between Python lists and tuples.",
+                "status": "met",
+                "evidence": "The response provides two distinct differences: mutability (mutable vs immutable) and syntax (square brackets vs parentheses)."
+            },
+            {
+                "requirement_id": "REQ_006",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain the difference in mutability between Python lists and tuples.",
+                "status": "met",
+                "evidence": "The response explains mutability by stating 'Lists are mutable' and 'Tuples are immutable'."
+            },
+            {
+                "requirement_id": "REQ_007",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain the usual syntax difference between Python lists and tuples.",
+                "status": "met",
+                "evidence": "The response explains syntax differences by noting lists 'use square brackets' and tuples 'generally use parentheses'."
+            }
+        ],
+        "requirement_coverage": {
+            "total_requirements": 3,
+            "met": 3,
+            "partially_met": 0,
+            "not_met": 0,
+            "coverage_percentage": 100.0,
+            "dimension_results": {
+                "instruction_following": {
+                    "total_requirements": 1,
+                    "coverage_percentage": 100.0
+                },
+                "completeness": {
+                    "total_requirements": 2,
+                    "coverage_percentage": 100.0
+                }
+            }
+        }
+    }
+]

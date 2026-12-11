@@ -1,0 +1,54 @@
+
+{
+    "requirements_version": "1.0",
+    "prompts": {
+        "PROMPT_001": [
+            {
+                "requirement_id": "REQ_001",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Provide a direct answer identifying a capital city as the capital of Australia."
+            }
+        ],
+        "PROMPT_002": [
+            {
+                "requirement_id": "REQ_002",
+                "dimension": "instruction_following",
+                "type": "format",
+                "description": "Present the explanation in exactly two bullet points."
+            },
+            {
+                "requirement_id": "REQ_003",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain that Python lists are ordered collections."
+            },
+            {
+                "requirement_id": "REQ_004",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain that Python lists are mutable."
+            }
+        ],
+        "PROMPT_003": [
+            {
+                "requirement_id": "REQ_005",
+                "dimension": "instruction_following",
+                "type": "quantity",
+                "description": "Provide two distinct differences between Python lists and tuples."
+            },
+            {
+                "requirement_id": "REQ_006",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain the difference in mutability between Python lists and tuples."
+            },
+            {
+                "requirement_id": "REQ_007",
+                "dimension": "completeness",
+                "type": "content",
+                "description": "Explain the usual syntax difference between Python lists and tuples."
+            }
+        ]
+    }
+}

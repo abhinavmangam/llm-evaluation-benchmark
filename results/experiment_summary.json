@@ -1,0 +1,87 @@
+{
+    "project": "LLM Evaluation Benchmark",
+    "report_type": "Consolidated Experiment Results",
+    "total_experiments": 6,
+    "baseline_run": 1,
+    "experiments": [
+        {
+            "run": 1,
+            "approach": "Original scoring rubric",
+            "evaluation_pairs": 6,
+            "dimension_comparisons": 30,
+            "exact_matches": 25,
+            "agreement_percentage": 83.33,
+            "mean_absolute_error": 0.27,
+            "disagreements": 5,
+            "agreement_change_percentage_points": 0.0,
+            "mae_change": 0.0
+        },
+        {
+            "run": 2,
+            "approach": "Improved scoring rubric",
+            "evaluation_pairs": 6,
+            "dimension_comparisons": 30,
+            "exact_matches": 26,
+            "agreement_percentage": 86.67,
+            "mean_absolute_error": 0.17,
+            "disagreements": 4,
+            "agreement_change_percentage_points": 3.34,
+            "mae_change": 0.1
+        },
+        {
+            "run": 3,
+            "approach": "Refined evaluator prompt",
+            "evaluation_pairs": 6,
+            "dimension_comparisons": 30,
+            "exact_matches": 26,
+            "agreement_percentage": 86.67,
+            "mean_absolute_error": 0.17,
+            "disagreements": 4,
+            "agreement_change_percentage_points": 3.34,
+            "mae_change": 0.1
+        },
+        {
+            "run": 4,
+            "approach": "Targeted rubric calibration",
+            "evaluation_pairs": 6,
+            "dimension_comparisons": 30,
+            "exact_matches": 28,
+            "agreement_percentage": 93.33,
+            "mean_absolute_error": 0.1,
+            "disagreements": 2,
+            "agreement_change_percentage_points": 10.0,
+            "mae_change": 0.17
+        },
+        {
+            "run": 5,
+            "approach": "Requirement-level evidence assessment",
+            "evaluation_pairs": 6,
+            "dimension_comparisons": 30,
+            "exact_matches": 27,
+            "agreement_percentage": 90.0,
+            "mean_absolute_error": 0.13,
+            "disagreements": 3,
+            "agreement_change_percentage_points": 6.67,
+            "mae_change": 0.14
+        },
+        {
+            "run": 6,
+            "approach": "Partial-credit calibration",
+            "evaluation_pairs": 6,
+            "dimension_comparisons": 30,
+            "exact_matches": 29,
+            "agreement_percentage": 96.67,
+            "mean_absolute_error": 0.07,
+            "disagreements": 1,
+            "agreement_change_percentage_points": 13.34,
+            "mae_change": 0.2
+        }
+    ],
+    "limitations": [
+        "The benchmark contains only six evaluation pairs.",
+        "Each run contains 30 dimension-level comparisons.",
+        "The same evaluation examples were reused across experiments.",
+        "Results represent agreement with one human evaluation set.",
+        "The findings should be treated as preliminary."
+    ]
+}
